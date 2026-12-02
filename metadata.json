@@ -1,0 +1,8 @@
+{
+  "name": "Remix VetoShop POS",
+  "description": "A Windows POS system for clothing stores featuring product imagery, sales management, and secure data logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
